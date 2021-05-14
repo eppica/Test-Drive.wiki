@@ -15,7 +15,7 @@ Clicando em um dos conteúdos, há uma tela que exibe as configurações do test
 
 ## Questões de escolha
 Aqui o usuário poderá escolher apenas uma resposta, e assim que marcado uma das opções será enviado para a próxima questão.  
-<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuesaãoTexto.png" width="800px"/>
+<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoTexto.png" width="800px"/>
 
 ## Questões de imagem
 Há dois tipos de questões de imagem: uma onde o usuário deve responder de acordo com a imagem exibida, e uma onde a resposta é a imagem.  
