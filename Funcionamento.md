@@ -6,19 +6,19 @@ Na tela inicial, caso o usuário não estiver logado, ele verá um botão com a 
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/TelaPrincipalLogin.png" width="800px"/>
 
 ## Tela de conteúdo
-Aqui temos listados todos os conteúdos da prova teórica, e o usuário pode escolher qualquer uma das opções para realizar o teste.
+Aqui temos listados todos os conteúdos da prova teórica, e o usuário pode escolher qualquer uma das opções para realizar o teste.  
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/Conteudos.png" width="800px"/>
 
 ## Tela de Questões
-Clicando em um dos conteúdos, há uma tela que exibe as configurações do teste para o usuário, onde ele pode clicar em começar e iniciar o teste.
+Clicando em um dos conteúdos, há uma tela que exibe as configurações do teste para o usuário, onde ele pode clicar em começar e iniciar o teste.  
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/QuestoesLegislacao.png" width="800px"/>
 
 ## Questões de escolha
-Aqui o usuário poderá escolher apenas uma resposta, e assim que marcado uma das opções será enviado para a próxima questão.
+Aqui o usuário poderá escolher apenas uma resposta, e assim que marcado uma das opções será enviado para a próxima questão.  
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuesaãoTexto.png" width="800px"/>
 
 ## Questões de imagem
-Há dois tipos de questões de imagem: uma onde o usuário deve responder de acordo com a imagem exibida, e uma onde a resposta é a imagem.
+Há dois tipos de questões de imagem: uma onde o usuário deve responder de acordo com a imagem exibida, e uma onde a resposta é a imagem.  
 
 ### Questão de acordo com a imagem 
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoImagem.png" width="800px"/>
