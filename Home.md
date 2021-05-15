@@ -1,5 +1,5 @@
-**Test Drive** é uma aplicação desenvolvida para a disciplina de Inovação e Novas Tecnologias, com o principal objetivo de ajudar estudantes que querem tirar carteira de motorias a praticar para o exame teórico, fazendo questionários de um conteúdo em específico ou fazendo um simulado.
+**Test Drive** é uma aplicativo desenvolvido para a disciplina de Inovação e Novas Tecnologias II, com o principal objetivo de ajudar estudantes que estão em processo de habilitação a praticar para o exame teórico, tanto realizando questionários de um conteúdo específico quanto realizando um simulado.
 
-Muitos estudantes reclamam que não conseguem passar no exame na primeira tentativa, e isso se deve porque é um conteúdo muito extenso, difícil de lembrar para aqueles que nunca prestaram atenção em todos os sinais de trânsito, e isso sem falar da legislação.
+Muitos estudantes neste processo se vem obrigados a realizar o exame teórico diversar vezes, visto que não conseguem alcançar a pontuação mínima exigida para aprovação. Isso se deve ao fato de o conteúdo ser muito extenso: Apenas placas de trânsito, são mais de 50. Isso tudo somado aos demais conteúdos de legislação, direção defensiva, primeiros socorros, mecânica e meio ambiente, tornam o conteúdo praticamente impossível de ser aprendido apenas nas 45 aulas obrigatórias.
 
-Mas com esse aplicativo, os estudantes podem testar seu conhecimento quando quiserem e de forma rápida. Praticando diariamente, quando chegar o dia da prova o conteúdo estará mais fixado na memória.
+Com este aplicativo, os alunos poderão testar seus conhecimentos a qualquer hora e qualquer lugar, de forma simplificada e prazerosa, fazendo com que o conteúdo já esteja bem aprendido no dia do exame.
