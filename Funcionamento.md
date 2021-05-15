@@ -8,7 +8,7 @@ Enquanto o aplicativo está carregando, é exibida uma tela com a logo do aplica
 
 
 ## Tela de conteúdo
-Sendo a tela inicial do aplicativo, aqui temos listados todos os conteúdos da prova teórica, e o usuário pode escolher qualquer uma das opções para realizar um questionário, ou selecionar a opção **Simulado**, para realizar uma prova nos padrões do DETRAN. Nesta tela também existe um botão onde ele pode acessar o [menu](https://github.com/eppica/Test-Drive/wiki/Funcionamento/#menu).
+Sendo a tela inicial do aplicativo, aqui temos listados todos os conteúdos da prova teórica, e o usuário pode escolher qualquer uma das opções para realizar um questionário, ou selecionar a opção **Simulado**, para realizar uma prova nos padrões do DETRAN. Nesta tela também existe um botão onde ele pode acessar o [menu](#menu).
 
 
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/TelaInicial.png" width="400px"/>
