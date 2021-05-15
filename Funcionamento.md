@@ -45,9 +45,9 @@ Ao finalizar o teste, são exibidos a quantidade de acertos e o tempo gasto naqu
 <br>
 
 
-<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoTextoRever.png" width="300px"/>
-<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoImagemRever.png" width="300px"/>
-<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoRespostaImagemRever.png" width="300px"/>
+<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoTextoRever.png" width="280px"/>
+<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoImagemRever.png" width="280px"/>
+<img src="https://github.com/eppica/Test-Drive/blob/main/mock/ExemploQuestaoRespostaImagemRever.png" width="280px"/>
 
 ## Menu
 Além do conteúdo principal, o usuário conta com um menu, onde ele pode acessar as configurações, as estatisticas e informações sobre o aplicativo. Nesta tela, o botão de menu é substituido por um **X** para que o usuário retorne à tela de conteúdos.  
