@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/eppica/Test-Drive/wiki)
 - [Funcionamento](https://github.com/eppica/Test-Drive/wiki/Funcionamento)
-   - [Tela de Carregamento](https://github.com/eppica/Test-Drive/wiki/Funcionamento#tela-de-carregamento)
+   - [Tela de carregamento](https://github.com/eppica/Test-Drive/wiki/Funcionamento#tela-de-carregamento)
    - [Tela de conteúdo](https://github.com/eppica/Test-Drive/wiki/Funcionamento#tela-de-conteúdo)
    - [Questionários e simulado](https://github.com/eppica/Test-Drive/wiki/Funcionamento#questionários-e-simulado)
    - [Tipos de questão](https://github.com/eppica/Test-Drive/wiki/Funcionamento#tipos-de-questão)
