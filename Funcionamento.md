@@ -15,7 +15,7 @@ Sendo a tela inicial do aplicativo, aqui temos listados todos os conteúdos da p
 
 
 ## Questionários e simulado
-Clicando em uma das opções, há uma tela que exibe as configurações do teste para o usuário, onde ele deve clicar em **Começar** para iniciar o teste. Após isso, irá aparecer algum dos [Tipos de questão](#tipos-de-questão).  
+Clicando em uma das opções, há uma tela que exibe as configurações do teste para o usuário, onde ele deve clicar em **Começar** para iniciar o teste. Após isso, irá aparecer algum dos [Tipos de questão](#tipos-de-questão). As questões serão armazenadas em um banco de dados.  
 
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/QuestoesLegislacao.png" width="280px"/>
 
