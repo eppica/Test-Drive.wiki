@@ -68,5 +68,7 @@ Nas configurações o usuário pode configurar notificações para lembra-lo de 
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/Configurações.png" width="280px"/>
 
 ### Sobre
-Na tela sobre são exibidas informações a respeito do aplicativo. Como os desenvolvedores, a versão e agradecimentos. Clicando no ❌ ele retorna à [Tela de conteúdo](#tela-de-conteúdo). 
+Na tela sobre são exibidas informações a respeito do aplicativo. Como os desenvolvedores, a versão e agradecimentos. Clicando no ❌ ele retorna à [Tela de conteúdo](#tela-de-conteúdo).   
+
+
 <img src="https://github.com/eppica/Test-Drive/blob/main/mock/Sobre.png" width="280px"/>
