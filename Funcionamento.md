@@ -1,4 +1,4 @@
-Aqui descreveremos o funcionamento básico do aplicativo. Você pode testar o fluxo básico clicando [aqui](https://balsamiq.cloud/s2r7t3n/pshja1j/r64D8?f=N4IgUiBcAMA0IDkpxAYWfAMhkAhHAsjgFo4DSUA2gLoC%2BQA%3D), e irá aparecer as mesmas telas que descreveremos aqui, porém de forma interativa, onde você pode clicar nas opções e andar pelas telas.
+Aqui descreveremos o funcionamento básico do aplicativo. Você pode testar o fluxo básico clicando [aqui](https://balsamiq.cloud/srg8jgk/pe79yj1/r2278?f=N4IgUiBcCMA0IDkpxAYWfAMhkAhHAsjgFo4DSUA2gLoC%2BQA%3D), e irá aparecer as mesmas telas que descreveremos aqui, porém de forma interativa, onde você pode clicar nas opções e andar pelas telas.
 
 ## Tela de carregamento
 Enquanto o aplicativo está carregando, é exibida uma tela com a logo do aplicativo para o usuário.  
